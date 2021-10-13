@@ -10,7 +10,7 @@
 <img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__icecreamCup.png" width="100" align="left" valign="left"> 
 
 ### Icecream in a wafer cup
->Blizzard with chocolate, nuts and caramel mixed in. All in a crunchy wafer cup. Wow. Thanks for asking, penguin's name is Jeremy
+>Blizzard with chocolate, nuts and caramel mixed in. All in a crunchy wafer cup. Wow
 
 `GEAR_icecreamCup`
 
