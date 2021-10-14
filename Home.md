@@ -14,7 +14,7 @@
 
 `GEAR_icecreamCup`
 
-# List of stuff added in v.1.0:
+# List of stuff added in first release:
 
 <img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__bananaChips.png" width="100" align="left">
 
