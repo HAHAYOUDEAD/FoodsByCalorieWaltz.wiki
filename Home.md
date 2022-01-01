@@ -1,3 +1,27 @@
+# New Years special:
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__glintwein.png" width="100" align="left"> 
+
+### Mulled Wine Kit
+>They call it Glintwein in Russia. Includes red wine and spices. Bring everything to a simmer(don't boil!) and enjoy your cold winter evenings
+
+`GEAR_glintwein`
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__glintweinCup.png" width="100" align="left"> 
+
+### Mulled Wine Glass
+>Warms your heart, literally and figuratively
+
+`GEAR_glintweinCup`
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__applesaucePryanik.png" width="100" align="left" valign="left"> 
+
+### Pryanik with Applesauce Filling
+>Glazed honey biscuits. Sweet, soft and aromatic. Perfect complement to a cup of hot tea. Check out the inside!
+
+`GEAR_applesaucePryanik`
+
+
 # New addition for Fury, Then Silence:
 
 <img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__strawberryPlombir.png" width="100" align="left"> 
