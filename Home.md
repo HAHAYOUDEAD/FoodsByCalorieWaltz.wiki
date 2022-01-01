@@ -3,7 +3,7 @@
 <img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__glintwein.png" width="100" align="left"> 
 
 ### Mulled Wine Kit
->They call it Glintwein in Russia. Includes red wine and spices. Bring everything to a simmer(don't boil!) and enjoy your cold winter evenings
+>They call it Glintwein in Russia. Includes red wine and spices
 
 `GEAR_glintwein`
 
@@ -17,7 +17,7 @@
 <img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__applesaucePryanik.png" width="100" align="left" valign="left"> 
 
 ### Pryanik with Applesauce Filling
->Glazed honey biscuits. Sweet, soft and aromatic. Perfect complement to a cup of hot tea. Check out the inside!
+>Glazed honey biscuits. Sweet, soft and aromatic. Perfect complement to a cup of hot tea
 
 `GEAR_applesaucePryanik`
 
