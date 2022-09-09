@@ -1,3 +1,34 @@
+# v1.0:
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__hematogen.png" width="100" align="left"> 
+
+### Hematogen
+>Albumin ingredient probably doesn't make a lot of sense. It's blood
+
+`GEAR_hematogen`
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__latteDrops.png" width="100" align="left"> 
+
+### Latte Drops
+>Condensed coffee cups in a form of candy. Tastes as good, without the whole brewing hassle
+
+`GEAR_latteDrops`
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__rahatLokum.png" width="100" align="left"> 
+
+### Turkish Delight
+>Delicate, delicious candy. Turkish classic. There's a flavor for everyone, so you can't say you don't like it
+
+`GEAR_rahatLokum`
+
+
+<img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__ABCSoup.png" width="100" align="left"> 
+
+### Alphabet Soup
+>Classic alphabet soup. Tastes of nostalgia and good mood
+
+`GEAR_ABCSoup`
+
 # New Years special:
 
 <img src="https://github.com/HAHAYOUDEAD/FoodsByCalorieWaltz/blob/main/Unity/Assets/InventoryGridIcons/ico_GearItem__glintwein.png" width="100" align="left"> 
